@@ -2,16 +2,11 @@
 
 <img src="assets/banner.svg" width="100%" alt="Bairon Villar · Software Developer, building at Starless">
 
-<br><br>
-
 <a href="https://linkedin.com/in/baironvillarberrios"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:baironvillarberrios@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-<br><br>
 
-<a href="https://github.com/Starless-org"><img src="https://avatars.githubusercontent.com/u/358791240?v=4" width="96" alt="Starless logo"></a>
-
-## [Starless](https://github.com/Starless-org)
+## <a href="https://github.com/Starless-org"><img src="https://avatars.githubusercontent.com/u/358791240?v=4" width="28" align="top" alt=""></a> [Starless](https://github.com/Starless-org)
 
 **Custom software from Antofagasta, Chile.**<br>
 Apps · Automation · Websites · Databases
@@ -21,15 +16,13 @@ Apps · Automation · Websites · Databases
 
 </div>
 
-<br>
-
 ## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/Starless-org/StarMusic/HEAD/site/public/star-music.png" width="28" alt=""> Star Music
+### <img src="https://raw.githubusercontent.com/Starless-org/StarMusic/HEAD/site/public/star-music.png" width="24" align="top" alt=""> Star Music
 
 Unofficial desktop client for Spotify Premium. Fast, signed releases, zero telemetry.
 
@@ -42,7 +35,7 @@ Unofficial desktop client for Spotify Premium. Fast, signed releases, zero telem
 </td>
 <td width="50%" valign="top">
 
-### Star
+### <img src="assets/star.svg" width="24" align="top" alt=""> Star
 
 The release kit that builds, packages and publishes our web and desktop apps.
 
@@ -88,7 +81,6 @@ Landing page for a video surveillance and electronic security company.
 
 <img src="https://skillicons.dev/icons?i=rust,ts,react,tauri,astro,nodejs,python,tailwind,docker,githubactions,vercel,git&perline=12" alt="Rust, TypeScript, React, Tauri, Astro, Node.js, Python, Tailwind, Docker, GitHub Actions, Vercel, Git">
 
-<br><br>
 
 ### Have a project in mind?
 
