@@ -1,130 +1,99 @@
 <div align="center">
-<a id="english"></a>
 
-# Hi, I'm Bairon 👋
+<img src="assets/banner.svg" width="100%" alt="Bairon Villar · Software Developer, building at Starless">
 
-**Computer Engineering student (INACAP, Antofagasta, Chile)**
-**Rust and TypeScript, mostly desktop software.**
+<br><br>
 
-[🌐 Portfolio](https://baironvillar.dev) · [📫 Email](mailto:baironvillarberrios@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/baironvillarberrios) · [🐙 GitHub](https://github.com/baironvillar)
+<a href="https://linkedin.com/in/baironvillarberrios"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:baironvillarberrios@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-**[Español →](#espanol)**
+<br><br>
 
-`Desktop systems` `Rust` `Tauri` `React` `TypeScript` `Automation` `Applied AI`
+<a href="https://github.com/Starless-org"><img src="https://avatars.githubusercontent.com/u/358791240?v=4" width="96" alt="Starless logo"></a>
 
----
+## [Starless](https://github.com/Starless-org)
 
-</div>
+**Custom software from Antofagasta, Chile.**<br>
+Apps · Automation · Websites · Databases
 
-## What I build
-
-Desktop apps, mostly. Right now a Spotify client for Windows, built with Tauri, Rust and
-React.
-
-I spend more time on the parts nobody sees — signed releases, startup time, the CI that
-publishes from a tag — than on the features.
-
-## Featured work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Starless](https://github.com/baironvillar/Starless)** | Unofficial desktop client for Spotify Premium. Decoded audio goes from the backend straight to the system driver over WASAPI and never touches the window. Signed auto-updates, zero telemetry, ES/EN. | Tauri 2 · Rust · React 19 · TypeScript |
-| **[Starter Motors Ecosystem](https://github.com/baironvillar/starter-motors-ecosystem)** | My final degree project — an ecosystem platform for the starter motor industry. | Next.js · Supabase |
-| **[fexsi-web](https://github.com/baironvillar/fexsi-web)** | Production site delivered to a client. | Astro · TypeScript |
-
-> Full case studies with architecture decisions and trade-offs live in my
-> [portfolio](https://baironvillar.dev).
-
-## Toolbox
-
-**Daily** — React · TypeScript · Rust · Tauri · Node · Git · Astro · Vercel
-**Built with** — Python · SQL · Vite · Bun · Biome · GitHub Actions · Docker
-**Learning** — Applied AI · MLOps · Cloud architecture
-
-## Currently
-
-- 🔨 Finishing my **final degree project** — a platform for the starter motor industry.
-- 🌱 Building **automation tooling for small businesses**: integrations that remove manual work.
-- 🎧 Building **[Starless](https://github.com/baironvillar/Starless)**, a Spotify desktop client in Rust.
-- 📬 Open to a **software engineering internship or junior role** in Santiago or remote.
-
-## Outside the terminal
-
-I live in Antofagasta, Chile. The connection is bad enough that I keep
-everything mirrored locally, and most of Starless was written between Friday night and
-Sunday.
-
----
-
-<div align="center">
-
-<a href="#english">🇬🇧 English</a> · <a href="#espanol">🇨🇱 Español</a>
+<a href="https://starless-org.pages.dev"><img src="https://img.shields.io/badge/Visit%20website-2F3B59?style=for-the-badge" alt="Visit website"></a>
+<a href="https://github.com/Starless-org"><img src="https://img.shields.io/badge/Explore%20the%20org-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore the org"></a>
 
 </div>
 
----
+<br>
 
-<a id="espanol"></a>
+## Featured projects
 
-# Español
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### <img src="https://raw.githubusercontent.com/Starless-org/StarMusic/HEAD/site/public/star-music.png" width="28" alt=""> Star Music
 
-**Estudiante de Ingeniería en Informática (INACAP, Antofagasta, Chile)**
-**Rust y TypeScript, mayormente software de escritorio.**
+Unofficial desktop client for Spotify Premium. Fast, signed releases, zero telemetry.
 
-[🌐 Portafolio](https://baironvillar.dev) · [📫 Email](mailto:baironvillarberrios@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/baironvillarberrios) · [🐙 GitHub](https://github.com/baironvillar)
+`Tauri` `Rust` `React`
 
-`Sistemas de escritorio` `Rust` `Tauri` `React` `TypeScript` `Automatización` `IA aplicada`
+<a href="https://github.com/Starless-org/StarMusic/releases/latest"><img src="https://img.shields.io/github/v/release/Starless-org/StarMusic?style=for-the-badge&label=Download&color=2ea44f" alt="Download the latest release"></a>
 
----
+[Website](https://starless-org.pages.dev/star-music/) · [Source](https://github.com/Starless-org/StarMusic)
 
-</div>
+</td>
+<td width="50%" valign="top">
 
-## Qué construyo
+### Star
 
-Aplicaciones de escritorio, sobre todo. Ahora mismo un cliente de Spotify para Windows, hecho
-con Tauri, Rust y React.
+The release kit that builds, packages and publishes our web and desktop apps.
 
-Le dedico más tiempo a las partes que nadie ve — las releases firmadas, el tiempo de arranque,
-el CI que publica desde un tag — que a las funcionalidades.
+`TypeScript` `Vite` `Tauri`
 
-## Proyectos
+<a href="https://github.com/Starless-org/Star"><img src="https://img.shields.io/badge/View%20code-24292F?style=for-the-badge&logo=github&logoColor=white" alt="View code"></a>
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| **[Starless](https://github.com/baironvillar/Starless)** | Cliente de escritorio no oficial para Spotify Premium. El audio decodificado va del backend directo al driver del sistema por WASAPI y nunca pasa por la ventana. Actualizaciones firmadas, cero telemetría, ES/EN. | Tauri 2 · Rust · React 19 · TypeScript |
-| **[Starter Motors Ecosystem](https://github.com/baironvillar/starter-motors-ecosystem)** | Mi proyecto de título — plataforma para la industria de motores de arranque. | Next.js · Supabase |
-| **[fexsi-web](https://github.com/baironvillar/fexsi-web)** | Sitio en producción entregado a un cliente. | Astro · TypeScript |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-> Los casos de estudio completos, con decisiones de arquitectura y sus trade-offs, están en mi
-> [portafolio](https://baironvillar.dev).
+### Fexsi
+
+Corporate website for an industrial engineering company. Delivered and in production.
+
+`Astro` `TypeScript` `Vercel`
+
+<a href="https://fexsi.vercel.app"><img src="https://img.shields.io/badge/Live%20site-2F3B59?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+
+[Source](https://github.com/baironvillar/fexsi-web)
+
+</td>
+<td width="50%" valign="top">
+
+### Berces
+
+Landing page for a video surveillance and electronic security company.
+
+`Astro` `React` `Tailwind`
+
+<a href="https://berces.vercel.app"><img src="https://img.shields.io/badge/Live%20site-2F3B59?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+
+[Source](https://github.com/baironvillar/landing-berces)
+
+</td>
+</tr>
+</table>
 
 ## Stack
 
-**A diario** — React · TypeScript · Rust · Tauri · Node · Git · Astro · Vercel
-**Construido con** — Python · SQL · Vite · Bun · Biome · GitHub Actions · Docker
-**Aprendiendo** — IA aplicada · MLOps · Arquitectura cloud
-
-## Ahora
-
-- 🔨 Terminando mi **proyecto de título** — una plataforma para la industria de motores de arranque.
-- 🌱 Construyendo **herramientas de automatización para pymes**: integraciones que quitan trabajo manual.
-- 🎧 Construyendo **[Starless](https://github.com/baironvillar/Starless)**, un cliente de escritorio en Rust.
-- 📬 Disponible para **práctica o junior en desarrollo de software** en Santiago o remoto.
-
-## Fuera de la terminal
-
-Vivo en Antofagasta, Chile. La conexión es lo bastante mala como para que
-tenga todo espejado en local, y la mayor parte de Starless la escribí entre el viernes y el
-domingo.
-
----
-
 <div align="center">
 
-<a href="#english">🇬🇧 English</a> · <a href="#espanol">🇨🇱 Español</a>
+<img src="https://skillicons.dev/icons?i=rust,ts,react,tauri,astro,nodejs,python,tailwind,docker,githubactions,vercel,git&perline=12" alt="Rust, TypeScript, React, Tauri, Astro, Node.js, Python, Tailwind, Docker, GitHub Actions, Vercel, Git">
+
+<br><br>
+
+### Have a project in mind?
+
+<a href="mailto:baironvillarberrios@gmail.com"><img src="https://img.shields.io/badge/Let%E2%80%99s%20talk-2ea44f?style=for-the-badge" alt="Let’s talk"></a>
+
+<sub>Computer Engineering student at INACAP · Open to internships and junior roles · Santiago or remote</sub>
 
 </div>
-
----
