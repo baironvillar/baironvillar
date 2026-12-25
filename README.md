@@ -37,7 +37,7 @@ What to do each day in Chilean cities, starting in Antofagasta: events on a map,
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/Starless-org/StarMusic/HEAD/site/public/star-music.png" width="24" align="top" alt=""> Star Music
+### <img src="https://raw.githubusercontent.com/Starless-org/StarMusic/HEAD/public/star-music.svg" width="24" align="top" alt=""> Star Music
 
 Unofficial desktop client for Spotify Premium. Fast, signed releases, zero telemetry.
 
