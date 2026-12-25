@@ -20,6 +20,19 @@ Apps · Automation · Websites · Databases
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### <img src="assets/stelo.svg" width="24" align="top" alt=""> Stelo
+
+What to do each day in Chilean cities, starting in Antofagasta: events on a map, with price, directions and source. **In development.**
+
+`React` `TypeScript` `Supabase` `Cloudflare Workers`
+
+<a href="https://www.instagram.com/stelochile/"><img src="https://img.shields.io/badge/Follow%20%40stelochile-F0208F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow @stelochile on Instagram"></a>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### <img src="https://raw.githubusercontent.com/Starless-org/StarMusic/HEAD/site/public/star-music.png" width="24" align="top" alt=""> Star Music
