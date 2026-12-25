@@ -2,6 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Bairon Villar · Software Developer, building at Starless">
 
+<a href="https://baironvillar.pages.dev/en/"><img src="https://img.shields.io/badge/Portfolio-2F3B59?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/baironvillarberrios"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:baironvillarberrios@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
@@ -28,6 +29,7 @@ What to do each day in Chilean cities, starting in Antofagasta: events on a map,
 
 `React` `TypeScript` `Supabase` `Cloudflare Workers`
 
+<a href="https://stelo.starless.workers.dev"><img src="https://img.shields.io/badge/Visit%20website-2F3B59?style=for-the-badge" alt="Visit the Stelo website"></a>
 <a href="https://www.instagram.com/stelochile/"><img src="https://img.shields.io/badge/Follow%20%40stelochile-F0208F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow @stelochile on Instagram"></a>
 
 </td>
