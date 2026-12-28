@@ -7,7 +7,7 @@
 <a href="mailto:baironvillarberrios@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 
-## <a href="https://github.com/Starless-org"><img src="https://avatars.githubusercontent.com/u/358791240?v=4" width="28" align="top" alt=""></a> [Starless](https://github.com/Starless-org)
+## <a href="https://github.com/Starless-org"><img src="assets/starless.svg" width="28" align="top" alt=""></a> [Starless](https://github.com/Starless-org)
 
 **Custom software from Antofagasta, Chile.**<br>
 Apps · Automation · Websites · Databases
